@@ -1,0 +1,56 @@
+#slider-2 .js-list-wrapper {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scroll-snap-type: x mandatory;
+}
+
+#slider-2 .js-slide {
+  scroll-snap-align: start;
+}
+
+#slider-2 .s-slider-type-6__arrows {
+  z-index: 4;
+  pointer-events: none;
+}
+
+#slider-2 .s-slider-type-6__arrow {
+  pointer-events: auto;
+}
+
+.gallery-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 3rem 3.25rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #222;
+  color: #fff;
+}
+
+.gallery-dialog::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+
+.gallery-dialog img {
+  display: block;
+  max-width: min(58rem, calc(100vw - 7rem));
+  max-height: 78dvh;
+  object-fit: contain;
+}
+
+.gallery-dialog button {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: #222;
+  color: #fff;
+  font: 1.75rem/1 system-ui;
+  cursor: pointer;
+}
+
+.gallery-close { top: 0.15rem; right: 0.15rem; }
+.gallery-previous { top: 50%; left: 0.15rem; }
+.gallery-next { top: 50%; right: 0.15rem; }
